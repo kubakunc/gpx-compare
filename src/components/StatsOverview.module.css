@@ -1,0 +1,148 @@
+.container {
+    padding: 1rem 1.5rem;
+    margin-top: 1rem;
+    animation: slideUp 0.5s ease;
+}
+
+.title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    text-align: center;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.headerCell {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+    position: relative;
+    flex: 1;
+}
+
+.headerCell:last-child {
+    justify-content: flex-end;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.vsBadge {
+    position: absolute;
+    left: -1.5rem;
+    transform: translateX(-50%);
+    background: var(--bg-base);
+    padding: 0.2rem 0.5rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.statRows {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.statRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background: var(--bg-surface);
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+    border: 1px solid var(--border-color);
+}
+
+.statRow:hover {
+    background: var(--bg-surface-hover);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.statLabel {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    width: 40%;
+}
+
+.statLabel svg {
+    color: var(--accent-primary);
+    opacity: 0.8;
+}
+
+.statValues {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    gap: 1rem;
+}
+
+.valueBox {
+    font-weight: 600;
+    font-size: 1.1rem;
+    min-width: 80px;
+}
+
+.valueBox:last-child {
+    text-align: right;
+}
+
+.diffBadge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    min-width: 80px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.diffPos {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.diffNeg {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.diffNeut {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

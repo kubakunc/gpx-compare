@@ -1,0 +1,81 @@
+.dropzone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 1rem;
+    border: 2px dashed var(--border-color);
+    background: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    text-align: center;
+    user-select: none;
+    box-shadow: var(--glass-shadow);
+}
+
+.dropzone:hover {
+    border-color: var(--accent-primary);
+    transform: translateY(-2px);
+    background: var(--bg-surface-hover);
+}
+
+.activeDrag {
+    border-color: var(--accent-primary);
+    background: #eff6ff;
+    transform: scale(1.02);
+}
+
+.iconWrapper {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 50%;
+    background: var(--bg-base);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05) inset;
+    transition: all 0.3s ease;
+}
+
+.dropzone:hover .iconWrapper {
+    background: #dbeafe;
+    transform: scale(1.1);
+}
+
+.icon {
+    color: var(--text-secondary);
+    transition: color 0.3s ease;
+}
+
+.activeIcon {
+    color: var(--accent-primary);
+    transform: scale(1.1);
+}
+
+.dropzone:hover .icon {
+    color: var(--accent-primary);
+}
+
+.label {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtext {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.selectedFile {
+    color: var(--text-primary);
+    font-weight: 500;
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: var(--bg-base);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    margin-top: 0.5rem;
+}
